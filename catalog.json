@@ -1,5 +1,5 @@
 {
-  "generado": "2026-10-04T11:22:05.602Z",
+  "generado": "2026-10-04T11:23:55.569Z",
   "entradas": [
     {
       "slug": "bouncy-accordion",
@@ -41,7 +41,9 @@
         "lucide-react",
         "motion"
       ],
-      "usado_en": [],
+      "usado_en": [
+        "campus"
+      ],
       "agregado_por": "francovassallo",
       "fecha": "2026-10-04",
       "caracter": {
