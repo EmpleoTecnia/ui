@@ -1,0 +1,200 @@
+beUI
+Components
+Blocks
+Agents
+Charts
+Playground
+Sponsors
+Light theme
+Light theme
+Dark theme
+Dark theme
+System theme
+System theme
+Get Pro
+
+INTRO
+
+Home
+
+GUIDES
+
+Motion Guides
+Agent Guide
+OpenUI
+AI AGENTS
+18
+Voice Orb
+NEW
+Message Bubble
+Message
+Message Scroller
+Prompt Input
+Todo List
+Code Block
+Approval Card
+File Diff
+Tool Result
+Streaming Response
+Image Generation
+Tool Approval
+Citations
+Agent Activity
+Agent Loading States
+AI Sidebar
+Chat App
+COMPONENTS
+48
+Arc Picker
+NEW
+Sortable List
+NEW
+Image Viewer
+NEW
+Date Range Picker
+NEW
+Animated Color Selector
+Animated Breadcrumb
+Tilt Card
+Button
+Animated CTA Buttons
+Expandable Control
+Adaptive Stepper
+Marquee
+Tabs
+Switch
+Input
+Select
+Combobox
+Multi Select
+Checkbox
+Radio Group
+Bottom Sheet
+Pull to Refresh
+Shared Layout Background
+Bounce Sidebar
+Animated Sidebar
+File Tree
+Preview Rail
+Dock
+Tooltip
+Animated Context Menu
+Popover
+Morphing Modal
+Center Morph Modal
+Text Animation
+Number Animation
+Animated Badge
+Action Swap
+Animated Toast Stack
+Theme Toggle
+Bouncy Accordion
+Drawer
+Scroll Animation
+Range Slider
+Wheel Picker
+Table
+Shader Background
+Cylinder Carousel
+Loader
+BLOCKS
+23
+Infinite Masonry
+Notification Stack
+Project Folder
+Card Folder
+Fixtures
+Availability Scheduler
+Multi-chain Swap
+Dynamic Island
+Command Palette
+Morphing Search
+Expandable Action Bar
+Overflow Actions
+Expandable Tabs
+Morphing Tabs
+Swipeable List
+File Upload
+Prediction Market
+Wallet Card
+OTP Input
+Sign Up Form
+Bloom Menu
+Feedback Widget
+404 / Not Found
+Components
+Bouncy Accordion
+Bouncy Accordion
+Copy Page
+
+Single-open accordion with weighted spring layout, icon rows and reduced-motion-safe content reveals.
+
+Preview
+Preview
+Preview
+Usage
+Usage
+Code
+Code
+Release Brief
+Collect launch notes, owners, and risks in one compact handoff before the release window opens.
+Launch Checklist
+Verify copy, links, analytics, rollback steps, and final approvals without leaving the queue.
+Campaign Notes
+Keep channel-specific notes close to the task while preserving a calm collapsed list.
+Rollout Calendar
+Plan announcements, staging checks, reminders, and quiet periods around the same timeline.
+Ship Build
+Track the current artifact, deploy status, and final sign-off before marking the release complete.
+Archive Assets
+Move final copy, images, and source files into the campaign folder once the rollout is done.
+Install
+
+Add it with the shadcn CLI, or copy the source manually.
+
+CLI
+CLI
+Manual
+Manual
+bun
+bun
+npm
+npm
+pnpm
+pnpm
+yarn
+yarn
+$ bunx --bun shadcn add @beui/
+bouncy-accordion
+bouncy-accordion
+API Reference
+items
+BouncyAccordionItem[]
+—
+value?
+string | null
+—
+defaultValue?
+string | null
+null
+onValueChange?
+((value: string | null) => void)
+—
+collapsible?
+boolean
+true
+className?
+string
+—
+classNames?
+BouncyAccordionClassNames
+—
+Related components
+Table
+
+Virtualized data table that stays smooth at 10k+ rows, with sortable headers, row selection, column resize and reorder, and a sticky header. Minimal, reduced-motion-safe motion.
+
+Sortable List
+NEW
+
+Composable sorta

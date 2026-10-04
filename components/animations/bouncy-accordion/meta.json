@@ -1,0 +1,42 @@
+{
+  "slug": "bouncy-accordion",
+  "nombre": "Acordeón con rebote",
+  "categoria": "animations",
+  "estado": "referencia",
+  "origen": {
+    "nombre": "beui.dev",
+    "url": "https://beui.dev/components/motion/bouncy-accordion",
+    "licencia": "desconocida"
+  },
+  "publicable": false,
+  "por_que_entro": "Le da vida a una lista que si no queda estática y aburrida: cada ítem se abre con rebote",
+  "sirve_para": [
+    "el programa de la ficha de un curso, módulo por módulo",
+    "preguntas frecuentes"
+  ],
+  "no_sirve_para": [],
+  "etiquetas": [
+    "acordeon",
+    "desplegable",
+    "rebote",
+    "programa",
+    "faq",
+    "lista"
+  ],
+  "tokens": [],
+  "dependencias": [
+    "clsx",
+    "lucide-react",
+    "motion",
+    "tailwind-merge"
+  ],
+  "usado_en": [],
+  "agregado_por": "francovassallo",
+  "fecha": "2026-10-04",
+  "capturas": "manual",
+  "caracter": {
+    "movimiento": "marcado",
+    "tono": "jugueton",
+    "densidad": "equilibrado"
+  }
+}

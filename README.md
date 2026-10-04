@@ -43,14 +43,19 @@ Tu app las mapea una vez a sus propios tokens, y listo.
 ## Catálogo
 
 <!-- catalogo:inicio -->
-18 entradas, 11 adoptadas.
+19 entradas, 11 adoptadas.
 
-- **[Componentes](components/)** (18): [buttons](components/buttons/) · [feedback](components/feedback/) · [fields](components/fields/) · [menus](components/menus/) · [pickers](components/pickers/) · [toggles](components/toggles/)
+- **[Componentes](components/)** (19): [animations](components/animations/) · [buttons](components/buttons/) · [feedback](components/feedback/) · [fields](components/fields/) · [menus](components/menus/) · [pickers](components/pickers/) · [toggles](components/toggles/)
 
 ### Últimas que entraron
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="components/animations/bouncy-accordion/"><img src="components/animations/bouncy-accordion/preview.png" width="100%" alt="Acordeón con rebote"></a><br><b><a href="components/animations/bouncy-accordion/">Acordeón con rebote</a></b> · referencia<br>
+<sub>Le da vida a una lista que si no queda estática y aburrida: cada ítem se abre con rebote</sub><br>
+<sub><a href="https://beui.dev/components/motion/bouncy-accordion">Ver original en beui.dev ↗</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="components/buttons/action-button/"><img src="components/buttons/action-button/preview.webp" width="100%" alt="Botón con estado"></a><br><b><a href="components/buttons/action-button/">Botón con estado</a></b> · adoptado<br>
 <sub>Muy simple, pero tiene movimiento y la acción ahí mismo, sin depender de un label o mensajes fuera del botón: guardar, guardando, guardado.</sub><br>
@@ -61,13 +66,13 @@ Tu app las mapea una vez a sus propios tokens, y listo.
 <sub>Para eliminar cosas de una lista está genial: el botón se transforma y te da la oportunidad de restablecer.</sub><br>
 <sub><a href="https://uiarc.dev/components/confirm-morph">Ver original en Arc UI ↗</a> · <a href="https://empleotecnia.github.io/ui/c/buttons/confirm-morph/">Probarlo ↗</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="components/buttons/hold-to-confirm/"><img src="components/buttons/hold-to-confirm/preview.png" width="100%" alt="Mantener para confirmar"></a><br><b><a href="components/buttons/hold-to-confirm/">Mantener para confirmar</a></b> · referencia<br>
 <sub>Confirmar manteniendo apretado, sin pop-up: para eliminar algo importante pero no tan importante.</sub><br>
 <sub><a href="https://uiarc.dev/components/hold-to-confirm">Ver original en Arc UI ↗</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="components/feedback/status-mark/"><img src="components/feedback/status-mark/preview.webp" width="100%" alt="Marca de estado"></a><br><b><a href="components/feedback/status-mark/">Marca de estado</a></b> · adoptado<br>
 <sub>Me gustó todo: el mismo círculo que se transforma de punteado a girando a tilde o cruz, y que tacha la etiqueta al terminar.</sub><br>
@@ -77,11 +82,6 @@ Tu app las mapea una vez a sus propios tokens, y listo.
 <a href="components/fields/mention-input/"><img src="components/fields/mention-input/preview.png" width="100%" alt="Campo con menciones"></a><br><b><a href="components/fields/mention-input/">Campo con menciones</a></b> · referencia<br>
 <sub>Para etiquetar personas en un chat: la mención resalta muy bien en la conversación.</sub><br>
 <sub><a href="https://uiarc.dev/components/mention-input">Ver original en Arc UI ↗</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="components/fields/number-field/"><img src="components/fields/number-field/preview.webp" width="100%" alt="Campo numérico"></a><br><b><a href="components/fields/number-field/">Campo numérico</a></b> · adoptado<br>
-<sub>La dinámica: la alerta cuando llegás al máximo y cómo te va sumando el precio a medida que agregás.</sub><br>
-<sub><a href="https://uiarc.dev/components/number-field">Ver original en Arc UI ↗</a> · <a href="https://empleotecnia.github.io/ui/c/fields/number-field/">Probarlo ↗</a></sub>
 </td>
 </tr>
 </table>
