@@ -1,11 +1,11 @@
 {
-  "generado": "2026-10-04T11:20:24.456Z",
+  "generado": "2026-10-04T11:22:05.602Z",
   "entradas": [
     {
       "slug": "bouncy-accordion",
       "nombre": "Acordeón con rebote",
       "categoria": "animations",
-      "estado": "referencia",
+      "estado": "adoptado",
       "origen": {
         "nombre": "beui.dev",
         "url": "https://beui.dev/components/motion/bouncy-accordion",
@@ -17,7 +17,10 @@
         "el programa de la ficha de un curso, módulo por módulo",
         "preguntas frecuentes"
       ],
-      "no_sirve_para": [],
+      "no_sirve_para": [
+        "Contenido que hay que ver todo junto para comparar",
+        "Listas de más de 8 o 10 filas"
+      ],
       "etiquetas": [
         "acordeon",
         "desplegable",
@@ -26,28 +29,35 @@
         "faq",
         "lista"
       ],
-      "tokens": [],
+      "tokens": [
+        "--ui-dur",
+        "--ui-ink",
+        "--ui-surface",
+        "--ui-font-text",
+        "--ui-ink-muted",
+        "--ui-ink-soft"
+      ],
       "dependencias": [
-        "clsx",
         "lucide-react",
-        "motion",
-        "tailwind-merge"
+        "motion"
       ],
       "usado_en": [],
       "agregado_por": "francovassallo",
       "fecha": "2026-10-04",
-      "capturas": "manual",
       "caracter": {
         "movimiento": "marcado",
         "tono": "jugueton",
         "densidad": "equilibrado"
       },
+      "captura_de": "7199dbda65a5",
       "tipo": "components",
       "ruta": "components/animations/bouncy-accordion",
       "url_github": "https://github.com/EmpleoTecnia/ui/tree/main/components/animations/bouncy-accordion",
       "preview_png": "components/animations/bouncy-accordion/preview.png",
-      "preview_webp": null,
-      "archivos_codigo": []
+      "preview_webp": "components/animations/bouncy-accordion/preview.webp",
+      "archivos_codigo": [
+        "BouncyAccordion.tsx"
+      ]
     },
     {
       "slug": "action-button",

@@ -43,7 +43,7 @@ Tu app las mapea una vez a sus propios tokens, y listo.
 ## Catálogo
 
 <!-- catalogo:inicio -->
-19 entradas, 11 adoptadas.
+19 entradas, 12 adoptadas.
 
 - **[Componentes](components/)** (19): [animations](components/animations/) · [buttons](components/buttons/) · [feedback](components/feedback/) · [fields](components/fields/) · [menus](components/menus/) · [pickers](components/pickers/) · [toggles](components/toggles/)
 
@@ -52,9 +52,9 @@ Tu app las mapea una vez a sus propios tokens, y listo.
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="components/animations/bouncy-accordion/"><img src="components/animations/bouncy-accordion/preview.png" width="100%" alt="Acordeón con rebote"></a><br><b><a href="components/animations/bouncy-accordion/">Acordeón con rebote</a></b> · referencia<br>
+<a href="components/animations/bouncy-accordion/"><img src="components/animations/bouncy-accordion/preview.webp" width="100%" alt="Acordeón con rebote"></a><br><b><a href="components/animations/bouncy-accordion/">Acordeón con rebote</a></b> · adoptado<br>
 <sub>Le da vida a una lista que si no queda estática y aburrida: cada ítem se abre con rebote</sub><br>
-<sub><a href="https://beui.dev/components/motion/bouncy-accordion">Ver original en beui.dev ↗</a></sub>
+<sub><a href="https://beui.dev/components/motion/bouncy-accordion">Ver original en beui.dev ↗</a> · <a href="https://empleotecnia.github.io/ui/c/animations/bouncy-accordion/">Probarlo ↗</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="components/buttons/action-button/"><img src="components/buttons/action-button/preview.webp" width="100%" alt="Botón con estado"></a><br><b><a href="components/buttons/action-button/">Botón con estado</a></b> · adoptado<br>
